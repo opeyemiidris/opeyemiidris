@@ -13,6 +13,7 @@ Welcome to my GitHub! I’m a data enthusiast with a passion for extracting insi
 * 🗃️ SQL Basics
 * 📈 Data Visualization & Reporting
 * 📦 Git & GitHub
+    grow your YT-Channel-Saver project.
 
 ---
 
